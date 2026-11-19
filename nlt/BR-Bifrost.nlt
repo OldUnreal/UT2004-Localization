@@ -60,9 +60,9 @@ LocationName="BLAUWE ingang"
 
 [xBombDelivery0]
 ; EN: DestructionMessage="Red Team Scores!"
-DestructionMessage="Rode team scoort!"
+DestructionMessage="Team Rood scoort!"
 
 [xBombDelivery1]
 ; EN: DestructionMessage="Blue Team Scores!"
-DestructionMessage="Blauwe team scoort!"
+DestructionMessage="Team Blauw scoort!"
 

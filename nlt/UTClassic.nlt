@@ -19,7 +19,7 @@ ItemName="Sniper Rifle"
 
 [ClassicSniperRiflePickup]
 ; EN: PickupMessage="You got the Sniper Rifle."
-PickupMessage="Je hebt het Sniper Rifle."
+PickupMessage="Je hebt de Sniper Rifle."
 
 [DamTypeClassicHeadshot]
 ; EN: DeathString="%k put a bullet in %o's skull."

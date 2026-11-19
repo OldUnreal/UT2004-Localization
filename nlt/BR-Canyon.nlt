@@ -8,7 +8,7 @@ Description="Wreed, bloederig gevecht in de vrije natuur - wat wil je nog meer? 
 
 [Volume1]
 ; EN: LocationName="Blue Sniper Roost"
-LocationName="Blauwe sluipschuttersnest"
+LocationName="Blauw sluipschuttersnest"
 
 [Volume2]
 ; EN: LocationName="Blue Bomb Goal"
@@ -24,7 +24,7 @@ LocationName="Blauwe noordelijke spawnpoel"
 
 [Volume6]
 ; EN: LocationName="Red Sniper Roost"
-LocationName="Rode sluipschuttersnest"
+LocationName="Rood sluipschuttersnest"
 
 [Volume7]
 ; EN: LocationName="Red North Spawn Pool"

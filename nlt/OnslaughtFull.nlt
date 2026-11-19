@@ -39,7 +39,7 @@ VehicleNameString="DragonFly"
 
 [ONSGenericSD]
 ; EN: VehiclePositionString="indisposed"
-VehiclePositionString="onpasselijk"
+VehiclePositionString="verhinderd"
 VehicleNameString="TC-1200"
 
 [ONSHoverTank_IonPlasma]
@@ -60,7 +60,7 @@ VehicleNameString="Leviathan"
 
 [ONSPainter]
 ; EN: Description="The Target Painter, similar to the Ion Painter, fires a harmless, low power laser with its primary fire. Unlike the Ion Painter, however, this weapon calls in a bomber that launches a string of bombs in the direction the user is facing, centered on the painted target. The bombs will easily incinerate the target and any unfortunates that happen to be nearby."
-Description="De Target Painter vuurt, net als de Ion Painter, met zijn primaire vuur een onschadelijke laser met laag vermogen af. Anders dan de Ion Painter roept dit wapen echter een bommenwerper op, die een reeks bommen afwerpt in de richting waarin de gebruiker kijkt, gecentreerd op het gemarkeerde doel. De bommen verassen het doel en eventuele ongelukkigen in de buurt met gemak."
+Description="De Target Painter vuurt, net als de Ion Painter, met zijn primaire vuur een onschadelijke laser met laag vermogen af. Anders dan de Ion Painter roept dit wapen echter een bommenwerper op, die een reeks bommen afwerpt in de richting waarin de gebruiker kijkt, gecentreerd op het gemarkeerde doel. De bommen verbranden het doel en eventuele ongelukkigen in de buurt met gemak."
 ItemName="Target Painter"
 
 [ONSPainterPickup]

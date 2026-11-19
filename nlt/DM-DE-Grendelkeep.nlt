@@ -43,11 +43,11 @@ LocationName="Grote amp-hal"
 
 [ZoneInfo28]
 ; EN: LocationName="Upper Rocket Hall"
-LocationName="Bovenste raketthal"
+LocationName="Bovenste rakethal"
 
 [ZoneInfo3]
 ; EN: LocationName="Upper Rocket Hall"
-LocationName="Bovenste raketthal"
+LocationName="Bovenste rakethal"
 
 [ZoneInfo30]
 ; EN: LocationName="Great Room"
@@ -63,7 +63,7 @@ LocationName="Grote zaal"
 
 [ZoneInfo5]
 ; EN: LocationName="Upper Rocket Hall"
-LocationName="Bovenste raketthal"
+LocationName="Bovenste rakethal"
 
 [ZoneInfo6]
 ; EN: LocationName="Mini Hall"

@@ -40,19 +40,19 @@ LocationName="Blauwe foyer"
 
 [ZoneInfo40]
 ; EN: LocationName="Blue Left Upper Hall"
-LocationName="Blauwe linker bovenhal"
+LocationName="Blauwe linkerbovenhal"
 
 [ZoneInfo41]
 ; EN: LocationName="Blue Left Upper Hall"
-LocationName="Blauwe linker bovenhal"
+LocationName="Blauwe linkerbovenhal"
 
 [ZoneInfo42]
 ; EN: LocationName="Blue Right Upper Hall"
-LocationName="Blauwe rechter bovenhal"
+LocationName="Blauwe rechterbovenhal"
 
 [ZoneInfo43]
 ; EN: LocationName="Blue Right Upper Hall"
-LocationName="Blauwe rechter bovenhal"
+LocationName="Blauwe rechterbovenhal"
 
 [ZoneInfo44]
 ; EN: LocationName="Red Sniper Lift"
@@ -76,7 +76,7 @@ LocationName="Rode foyer"
 
 [ZoneInfo49]
 ; EN: LocationName="Red Left Upper Hall"
-LocationName="Rode linker bovenhal"
+LocationName="Rode linkerbovenhal"
 
 [ZoneInfo5]
 ; EN: LocationName="Blue Back Room"
@@ -84,19 +84,19 @@ LocationName="Blauwe achterkamer"
 
 [ZoneInfo50]
 ; EN: LocationName="Red Left Upper Hall"
-LocationName="Rode linker bovenhal"
+LocationName="Rode linkerbovenhal"
 
 [ZoneInfo51]
 ; EN: LocationName="Red Right Upper Hall"
-LocationName="Rode rechter bovenhal"
+LocationName="Rode rechterbovenhal"
 
 [ZoneInfo52]
 ; EN: LocationName="Red Right Upper Hall"
-LocationName="Rode rechter bovenhal"
+LocationName="Rode rechterbovenhal"
 
 [ZoneInfo53]
 ; EN: LocationName="Red Right Upper Hall"
-LocationName="Rode rechter bovenhal"
+LocationName="Rode rechterbovenhal"
 
 [ZoneInfo54]
 ; EN: LocationName="Red Foyer"
@@ -112,7 +112,7 @@ LocationName="Rode bovenste foyer"
 
 [ZoneInfo58]
 ; EN: LocationName="Red Left Upper Hall"
-LocationName="Rode linker bovenhal"
+LocationName="Rode linkerbovenhal"
 
 [ZoneInfo59]
 ; EN: LocationName="Red Left Hallway"
@@ -124,7 +124,7 @@ LocationName="Blauwe sluipschutterslift"
 
 [ZoneInfo60]
 ; EN: LocationName="Blue Right Upper Hall"
-LocationName="Blauwe rechter bovenhal"
+LocationName="Blauwe rechterbovenhal"
 
 [ZoneInfo61]
 ; EN: LocationName="Red Foyer"
@@ -196,7 +196,7 @@ LocationName="Blauwe bovenste foyer"
 
 [ZoneInfo77]
 ; EN: LocationName="Blue Left Upper Hall"
-LocationName="Blauwe linker bovenhal"
+LocationName="Blauwe linkerbovenhal"
 
 [ZoneInfo78]
 ; EN: LocationName="Blue Left Hallway"

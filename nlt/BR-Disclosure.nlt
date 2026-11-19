@@ -54,7 +54,7 @@ LocationName="Blauwe respawnhal"
 
 [ZoneInfo40]
 ; EN: LocationName="Red snipers nest"
-LocationName="Rode sluipschuttersnest"
+LocationName="Rood sluipschuttersnest"
 
 [ZoneInfo41]
 ; EN: LocationName="Bomb room"
@@ -174,7 +174,7 @@ LocationName="Blauwe sluipschuttersgang"
 
 [ZoneInfo68]
 ; EN: LocationName="Blue snipers nest"
-LocationName="Blauwe sluipschuttersnest"
+LocationName="Blauw sluipschuttersnest"
 
 [ZoneInfo69]
 ; EN: LocationName="Blue respawn hallway"

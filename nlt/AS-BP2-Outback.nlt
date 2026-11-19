@@ -38,7 +38,7 @@ Message="Brouwerijpoorten zijn open"
 
 [Action_DISPLAYMESSAGE3]
 ; EN: Message="The brewery has been breached...!"
-Message="De brouwerij is binnengedrongen...!"
+Message="Er is ingebroken in de brouwerij...!"
 
 [Action_DISPLAYMESSAGE4]
 ; EN: Message="Hops level at 9.8 % and holding"

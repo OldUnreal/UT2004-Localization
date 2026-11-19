@@ -235,7 +235,7 @@ AnnouncerName="Vrouw"
 
 [FirstBloodMessage]
 ; EN: FirstBloodString="drew first blood!"
-FirstBloodString="heeft First Blood!"
+FirstBloodString="maakte First Blood!"
 
 [GameObjective]
 ; EN: DestructionMessage="Objective Disabled!"
@@ -347,7 +347,7 @@ AttackString="valt aan"
 ; EN: HoldString="holding"
 HoldString="houdt vast"
 ; EN: FreelanceString="Sweeper"
-FreelanceString="Veger"
+FreelanceString="Libero"
 
 [StartupMessage]
 ; EN: Stage[0]="Waiting for other players."
@@ -391,7 +391,7 @@ TGPropDescText[0]="Bots doen mee of wisselen van team zodat de teams gelijk blij
 ; EN: TGPropDescText[1]="Players are forced to join the smaller team when they enter."
 TGPropDescText[1]="Spelers worden bij binnenkomst gedwongen bij het kleinste team te gaan."
 ; EN: TGPropDescText[2]="Specifies how much damage players from the same team can do to each other."
-TGPropDescText[2]="Bepaalt hoeveel schade spelers van hetzelfde team elkaar kunnen doen."
+TGPropDescText[2]="Bepaalt hoeveel schade spelers van hetzelfde team elkaar kunnen toebrengen."
 ; EN: TGPropDescText[3]="Determines whether members of opposing teams are allowed to join the same private chat room"
 TGPropDescText[3]="Bepaalt of leden van tegengestelde teams dezelfde privéchatroom mogen betreden"
 ; EN: TGPropDescText[4]="Maximum number of players on each team"

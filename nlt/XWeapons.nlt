@@ -57,7 +57,7 @@ PickupMessage="Je hebt de Bio-Rifle"
 
 [DamTypeAssaultBullet]
 ; EN: DeathString="%o was ventilated by %k's assault rifle."
-DeathString="%o werd doorzeefd door het Assault Rifle van %k."
+DeathString="%o werd doorzeefd door de Assault Rifle van %k."
 ; EN: FemaleSuicide="%o assaulted herself."
 FemaleSuicide="%o viel zichzelf aan."
 ; EN: MaleSuicide="%o assaulted himself."
@@ -209,7 +209,7 @@ PickupMessage="Je hebt 10 flakgranaten opgepakt."
 
 [FlakCannon]
 ; EN: Description="Trident Defensive Technologies Series 7 Flechette Cannon has been taken to the next step in evolution with the production of the Mk3 "Negotiator". The ionized flechettes are capable of delivering second and third-degree burns to organic tissue, cauterizing the wound instantly.||Payload delivery is achieved via one of two methods: ionized flechettes launched in a spread pattern directly from the barrel; or via fragmentation grenades that explode on impact, radiating flechettes in all directions."
-Description="Het Series 7 Flechette Cannon van Trident Defensive Technologies is met de productie van de Mk3 "Negotiator" naar de volgende evolutiestap gebracht. De geïoniseerde flechettes veroorzaken tweede- en derdegraads brandwonden in organisch weefsel en dichten de wond direct dicht.||De lading wordt op twee manieren afgeleverd: geïoniseerde flechettes die in een waaier rechtstreeks uit de loop worden afgevuurd, of fragmentatiegranaten die bij inslag ontploffen en flechettes in alle richtingen wegslingeren."
+Description="Het Series 7 Flechette Cannon van Trident Defensive Technologies is met de productie van de Mk3 "Negotiator" naar de volgende evolutiestap gebracht. De geïoniseerde flechettes veroorzaken tweede- en derdegraads brandwonden in organisch weefsel en sluiten de wond direct af.||De lading wordt op twee manieren afgeleverd: geïoniseerde flechettes die in een waaier rechtstreeks uit de loop worden afgevuurd, of fragmentatiegranaten die bij inslag ontploffen en flechettes in alle richtingen wegslingeren."
 ItemName="Flak Cannon"
 
 [FlakCannonPickup]
@@ -331,12 +331,12 @@ PickupMessage="Je hebt een shockkern opgepakt."
 
 [ShockRifle]
 ; EN: Description="The ASMD Shock Rifle has changed little since its incorporation into the Tournaments. The ASMD sports two firing modes capable of acting in concert to neutralize opponents in a devastating shockwave.||This combination attack is achieved when the weapon operator utilizes the secondary fire mode to deliver a charge of seeded plasma to the target.|Once the slow-moving plasma charge is within range of the target, the weapon operator may fire the photon beam into the plasma core, releasing the explosive energy of the anti-photons contained within the plasma's EM field."
-Description="Het ASMD Shock Rifle is sinds de opname in de toernooien weinig veranderd. Het ASMD heeft twee vuurmodi die samen tegenstanders kunnen uitschakelen in een verwoestende schokgolf.||Deze combinatieaanval ontstaat als de gebruiker met de secundaire vuurmodus een lading geënte plasma op het doel afvuurt.|Zodra de langzame plasmalading binnen bereik van het doel is, kan de gebruiker de fotonenstraal in de plasmakern schieten, waardoor de explosieve energie vrijkomt van de antifotonen in het EM-veld van het plasma."
+Description="De ASMD Shock Rifle is sinds de opname in de toernooien weinig veranderd. De ASMD heeft twee vuurmodi die samen tegenstanders kunnen uitschakelen in een verwoestende schokgolf.||Deze combinatieaanval ontstaat als de gebruiker met de secundaire vuurmodus een lading geënte plasma op het doel afvuurt.|Zodra de langzame plasmalading binnen bereik van het doel is, kan de gebruiker de fotonenstraal in de plasmakern schieten, waardoor de explosieve energie vrijkomt van de antifotonen in het EM-veld van het plasma."
 ItemName="Shock Rifle"
 
 [ShockRiflePickup]
 ; EN: PickupMessage="You got the Shock Rifle."
-PickupMessage="Je hebt het Shock Rifle."
+PickupMessage="Je hebt de Shock Rifle."
 
 [SniperAmmo]
 ; EN: ItemName="Lightning Charges"
@@ -360,7 +360,7 @@ ItemName="Super Shock Rifle"
 
 [SuperShockRiflePickup]
 ; EN: PickupMessage="You got the Super Shock Rifle."
-PickupMessage="Je hebt het Super Shock Rifle."
+PickupMessage="Je hebt de Super Shock Rifle."
 
 [TransAmmo]
 ItemName="TransLauncher"

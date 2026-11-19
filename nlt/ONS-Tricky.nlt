@@ -28,11 +28,11 @@ Message="Holy Shit-sprong!"
 
 [MessageTrigger3]
 ; EN: Message="Ben's sweet Gap"
-Message="Bens zoete sprong"
+Message="Bens gave sprong"
 
 [MessageTrigger4]
 ; EN: Message="Cleared Ben's sweet Gap!"
-Message="Bens zoete sprong gehaald!"
+Message="Bens gave sprong gehaald!"
 
 [MessageTrigger5]
 ; EN: Message="Unreal Gap!"
