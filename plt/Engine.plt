@@ -163,55 +163,59 @@ CDButton=Aktualizacja z płyty
 WebButton=Aktualizacja przez stronę
 cancelButton=Bez aktualizacji
 
+; LEAVE THIS ENTIRE FILE UNTRANSLATED - it was decided by consensus.
 [MasterMD5Commandlet]
 HelpCmd=mastermd5
-HelpOneLiner=Umożliwia edycję bazy danych Master MD5
-HelpUsage=mastermd5 [-option..] <params>
+HelpOneLiner="Manipulate the Master MD5 database."
+HelpUsage="mastermd5 [-option..] <params>"
 HelpWebLink=http://unreal.epicgames.com/servertips.htm
 HelpParm[0]=-c
-HelpDesc[0]=Tworzy nową bazę danych MD5
+HelpDesc[0]="Creates a new MD5 database."
 HelpParm[1]=-a
-HelpDesc[1]=Dodaje nowe pakiety do bazy danych
+HelpDesc[1]="Adds new packages to the database."
 HelpParm[2]=-s
-HelpDesc[2]=Pokazuje bieżącą bazę danych
+HelpDesc[2]="Show the current database."
 HelpParm[3]=-r
-HelpDesc[3]=Wymusza raportowanie wszystkich wpisów do <param>
+HelpDesc[3]="Force the revision of all entries to <param>."
 
+; LEAVE THIS ENTIRE FILE UNTRANSLATED - it was decided by consensus.
 [UModUnpackCommandlet]
 HelpCmd=umodunpack
-HelpOneLiner=Wypakowuje pliki UMOD
-HelpUsage=umodunpack [-option] <nazwapliku>
+HelpOneLiner="Unpack UMOD files."
+HelpUsage="umodunpack [-option] <filename>"
 HelpWebLink=http://unreal.epicgames.com/servertips.htm
 HelpParm[0]=-x
-HelpDesc[0]=Wypakowuje pliki z <nazwapliku>
+HelpDesc[0]="Extract files from <filename>."
 HelpParm[1]=-l
-HelpDesc[1]=Lista plików z pliku <nazwapliku> bez wypakowywania.
+HelpDesc[1]="List files in <filename> without extracting."
 
+; LEAVE THIS ENTIRE FILE UNTRANSLATED - it was decided by consensus.
 [ServerCommandlet]
 HelpCmd=server
-HelpOneLiner=Serwer gry sieciowej
-HelpUsage=server map.unr[?game=gametype] [-option...] [parm=value]...
+HelpOneLiner="Network game server"
+HelpUsage="server map.unr[?game=gametype] [-option...] [parm=value]..."
 HelpWebLink=http://unreal.epicgames.com/servertips.htm
-HelpParm[0]=Dziennik
-HelpDesc[0]=Umożliwia wygenerowanie pliku dziennika
+HelpParm[0]=Log
+HelpDesc[0]="Specify the log file to generate."
 HelpParm[1]=AllAdmin
-HelpDesc[1]=Przyznaje wszystkim graczom przywileje admina
+HelpDesc[1]="Give all players admin priveleges."
 
+; LEAVE THIS ENTIRE FILE UNTRANSLATED - it was decided by consensus.
 [ExportCacheCommandlet]
 HelpCmd=exportcache
-HelpOneLIner=Generuje zbuforowane wpisy w rekordach określonego pakietu.
-HelpUsage=exportcache [-a] [-y] [-v] <package.ext> [package.ext...] [destfilename.ucl]
+HelpOneLiner="Generates cache record entries for the specified packages."
+HelpUsage="exportcache [-a] [-y] [-v] <package.ext> [package.ext...] [destfilename.ucl]"
 HelpWebLink=http://unreal.epicgames.com/unrealcaching.htm
 HelpParm[0]=-a
+HelpDesc[0]="Update matching entries in destfilename.ucl.  Append any new entries."
 HelpParm[1]=-y
+HelpDesc[1]="Automatically answer 'Yes' to any prompts during the operation."
 HelpParm[2]=-v
-HelpParm[3]=package.ext
-HelpParm[4]=destfilename.ucl
-HelpDesc[0]=Aktualizuje odnalezione wpisy z destfilename.ucl.  Dodaje nowe wpisy.
-HelpDesc[1]="Automatyczna odpowiedź "tak" na wszystkie pytania, które pojawią się w trakcie wykonywania operacji."
-HelpDesc[2]=Verbose output (do pliku ucc.log)
-HelpDesc[3]=Wyświetla listę określonych pakietów (łącznie z rozszerzeniem), które mają zostać wyeksportowane. Dzikie karty są obsługiwane. Ścieżki nie są wymagane.
-HelpDesc[4]=Pliki docelowe do wyeksportowanych wpisów. Domyślna nazwa pliku to nazwa pakietu, który jest eksportowany. Aby wyeksportować wiele pakietów do jednego pliku .utc, musisz określić nazwę pliku docelowego.
+HelpDesc[2]="Verbose output (to ucc.log)"
+HelpParm[3]="package.ext"
+HelpDesc[3]="Space delimited list of packages (including extension) that should be exported.  Wildcards are supported.  Paths are not required."
+HelpParm[4]="destfilename.ucl"
+HelpDesc[4]="Destination file for exported entries.  Default filename is the name of the package being exported.  To export multiple packages to a single .ucl file, you must specify a destination filename."
 
 [AccessControl]
 IPBanned=Twój adres IP został zbanowany na tym serwerze.
